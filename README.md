@@ -6,7 +6,7 @@
 
 **Tauri · React · TypeScript · Rust · Python · FastAPI · SQLite · PostgreSQL**
 
-[Vídeos demonstrativos](#veja-o-upexnote-em-uso) · [Estado atual](#estado-atual) · [Arquitetura](#arquitetura-resumida) · [Privacidade](#princípios-obrigatórios)
+[Demonstrações técnicas](#demonstrações-técnicas) · [Estado atual](#estado-atual) · [Arquitetura](#arquitetura-resumida) · [Privacidade](#princípios-obrigatórios)
 
 ## Visão do produto
 
@@ -43,9 +43,9 @@ Hoje o UpexNote já reúne, numa única aplicação Windows, uma cadeia completa
 
 O fluxo principal já permite partir de uma transcrição, gerar uma prévia formatada, levar o conteúdo para o Caderno, editar e estudar o material e exportá-lo para uso externo ou continuidade em outras ferramentas de IA.
 
-## Veja o UpexNote em uso
+## Demonstrações técnicas
 
-### Demonstração do usuário · 1 min 36 s
+### Fluxo do usuário · 1 min 36 s
 
 Do conteúdo original ao material de estudo: o vídeo percorre a transcrição com escolha de motor, a Biblioteca, a geração de uma Prévia estruturada e o Caderno editável, além da exportação, das preferências e das opções de segurança, com legendas pontuais e trechos acelerados (sinalizados no vídeo).
 
@@ -53,13 +53,13 @@ https://github.com/user-attachments/assets/029c8c12-60b4-4134-90f3-33b0aa7aa9de
 
 A aplicação está em evolução e refinamento contínuos, com outras funcionalidades em desenvolvimento. Esta demonstração registra o fluxo disponível em outubro de 2026.
 
-### Demonstração administrativa · acesso restrito · 1 min 32 s
+### Administração · 1 min 32 s
 
 O perfil administrador também utiliza os recursos do usuário e conta com controles adicionais de segurança, registros de atividade, suporte e Data Studio. **O acesso à área administrativa é restrito a contas autorizadas.**
 
 https://github.com/user-attachments/assets/8aa30273-ce92-40df-be98-ac86d3ce65bb
 
-Os vídeos demonstram o estado atual do projeto. A publicação do código e dessas demonstrações não implica disponibilização pública da aplicação nem acesso à infraestrutura administrativa.
+Os registros audiovisuais documentam os fluxos disponíveis nas versões apresentadas. A publicação do código e dessas demonstrações não implica disponibilização pública da aplicação nem acesso à infraestrutura administrativa.
 
 ### Transcrições salvas automaticamente: RAW e clean
 
@@ -91,7 +91,7 @@ Os arquivos permanecem acessíveis na pasta escolhida e podem ser abertos fora d
 
 ## Estado atual
 
-**Marco de 26/11/2026:** edições Personal v0.45.0 e Internal v0.45.0-internal; catálogo BYOK de 13 modelos de transcrição (6 provedores) e 13 de formatação (5 provedores). Seleção Provedor → Modelo, opções recomendadas e alternativas com descrições dinâmicas. O alinhamento da Prévia estruturada foi aprovado visualmente nas duas edições. Ver [relatório de release R03.1 FULL](docs/RELEASE_R03_1_FULL_2026-11-26.md). Testes curtos não substituem benchmarks extensivos.
+**Marco de 26/11/2026:** edições Personal v0.45.0 e Internal v0.45.0-internal; catálogo BYOK de 13 modelos de transcrição (6 provedores) e 13 de formatação (5 provedores). Seleção Provedor → Modelo, opções recomendadas e alternativas com descrições dinâmicas. O alinhamento da Prévia estruturada foi aprovado visualmente nas duas edições. Referência: [relatório de release R03.1 FULL](docs/RELEASE_R03_1_FULL_2026-11-26.md). Testes curtos não substituem benchmarks extensivos.
 
 O produto já possui uma aplicação Windows instalada e validada, não apenas uma fundação ou protótipo. Estão entregues:
 
