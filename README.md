@@ -1,6 +1,34 @@
 # UpexNote
 
-> Transcreva, organize e explore suas conversas.
+> **Transcreva, organize e explore suas conversas.**
+>
+> Aplicação Windows local-first para transformar áudio e vídeo em conhecimento estruturado, pesquisável e reutilizável.
+
+**Tauri · React · TypeScript · Rust · Python · FastAPI · SQLite · PostgreSQL**
+
+[Vídeos demonstrativos](#veja-o-upexnote-em-uso) · [Estado atual](#estado-atual) · [Arquitetura](#arquitetura-resumida) · [Privacidade](#princípios-obrigatórios)
+
+## Visão do produto
+
+| Etapa | Benefício |
+| --- | --- |
+| Transcrição multimotor | Escolha de provedor e modelo conforme qualidade, custo, latência e diarização. |
+| Biblioteca e Prévia estruturada | Preservação do material original e organização de versões derivadas. |
+| Caderno | Estudo, edição, referências e construção de conhecimento. |
+| Exportação | Continuidade em documentos e outras ferramentas de IA. |
+| Administração (edição Internal) | Identidade, auditoria, suporte, telemetria e Data Studio. |
+
+```mermaid
+flowchart LR
+    A["Áudio / vídeo"] --> B["Transcrição multimotor"]
+    B --> C["RAW preservado"]
+    B --> D["Clean / Biblioteca"]
+    D --> E["Prévia estruturada"]
+    E --> F["Caderno"]
+    F --> G["Exportação / contexto"]
+    classDef primary fill:#0e7490,color:#fff,stroke:#155e75
+    class B,E,F primary
+```
 
 UpexNote é o produto local-first de transcrição, contexto e estudo do ecossistema UpexFlow. A aplicação está em evolução contínua e já avançou além de parte da documentação e dos materiais visuais atualmente disponíveis neste repositório.
 
@@ -81,6 +109,22 @@ O estado validado, o backlog imediato e o histórico de decisões vivem em [`doc
 
 ## Arquitetura resumida
 
+```mermaid
+flowchart TB
+    U["Usuário"] --> D["Desktop Windows • Tauri / React / TypeScript"]
+    D --> R["Comandos Rust / eventos NDJSON"]
+    R --> W["Worker Python • sidecar local"]
+    W --> S[("SQLite local")]
+    W --> M["Motores de transcrição"]
+    W --> K["Gerenciador de credenciais Windows"]
+    D -->|HTTPS| A["API FastAPI"]
+    A --> P[("PostgreSQL • VPS / EasyPanel")]
+    W -. "Acesso administrativo autorizado" .-> P
+    classDef primary fill:#0e7490,color:#fff,stroke:#155e75
+    class D,W,A primary
+```
+
+
 ```text
 Desktop Tauri + React + TypeScript
               │ comandos Rust + eventos NDJSON
@@ -132,3 +176,9 @@ Ler nesta ordem antes de alterar o projeto:
 6. [`docs/FUTURE_PRODUCT_IDEAS.md`](docs/FUTURE_PRODUCT_IDEAS.md) e [`docs/AI_MEDIA_EVOLUTION.md`](docs/AI_MEDIA_EVOLUTION.md) apenas como possibilidades futuras.
 
 Para continuidade entre contas ou agentes, consultar também [`docs/ACCOUNT_CONTINUITY_HANDOFF.md`](docs/ACCOUNT_CONTINUITY_HANDOFF.md).
+
+---
+
+**Projeto de Leonardo Cunha** · Concepção, UX, especificação, desenvolvimento assistido por IA, integração e validação.
+
+[UpexFlow](https://upexflow.com/) · [LinkedIn](https://www.linkedin.com/in/cunha-leo/) · [GitHub](https://github.com/cunha-leo)
